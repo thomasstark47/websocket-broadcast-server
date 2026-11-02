@@ -1,0 +1,36 @@
+{
+  "name": "websocket-broadcast-server",
+  "version": "1.0.0",
+  "description": "A CLI-based WebSocket broadcast server for real-time communication between multiple clients.",
+  "type": "module",
+  "bin": {
+    "broadcast-server": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": [
+    "websocket",
+    "broadcast-server",
+    "typescript",
+    "nodejs",
+    "cli",
+    "real-time"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "ws": "^8.22.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
