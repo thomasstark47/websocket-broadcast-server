@@ -4,7 +4,7 @@
   "description": "A CLI-based WebSocket broadcast server for real-time communication between multiple clients.",
   "type": "module",
   "bin": {
-    "broadcast-server": "./dist/cli.js"
+    "broadcast-server": "dist/cli.js"
   },
   "scripts": {
     "dev": "tsx src/cli.ts",
@@ -25,12 +25,21 @@
   "license": "MIT",
   "dependencies": {
     "commander": "^15.0.0",
-    "ws": "^8.22.1"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/ws": "^8.18.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
-  }
+  },
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WileE-Coyote2003/websocket-broadcast-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WileE-Coyote2003/websocket-broadcast-server/issues"
+  },
+  "homepage": "https://github.com/WileE-Coyote2003/websocket-broadcast-server#readme"
 }
